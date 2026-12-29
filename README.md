@@ -1,4 +1,11 @@
-# PHP Stubs File Sources
+<!-- markdownlint-disable MD033 MD041 -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/images/logos/local-php-stubs-horizontal-reversed.svg" />
+    <img src="assets/images/logos/local-php-stubs-horizontal-positive.svg" alt="Local PHP Stubs" height="48" />
+  </picture>
+</p>
+<!-- markdownlint-enable MD033 MD041 -->
 
 Custom stubs folder to use with VSCode's Intelephense extension for WordPress development.
 
